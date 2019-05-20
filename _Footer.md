@@ -1,11 +1,11 @@
 ||
 [Aufgabenstellung](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki) 
 ||
-[Umsetzung](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/Umsetzung)
+[Umsetzung](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/2.-Umsetzung)
 ||
-[Server](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/Server)
+[Server](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/3.-Server)
 ||
-[Client](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/Client)
+[Client](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/4.-Client)
 ||
-[ClientHandler](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/Clienthandler)
+[ClientHandler](https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/5.-Clienthandler)
 ||
