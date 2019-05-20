@@ -1,17 +1,15 @@
-# Projekt-Moderne-Programmierkonzepte
+# Multi-Client-Server
 
-## Multi-Client-Server
-
-### Aufgabenstellung
+## Aufgabenstellung
 Es soll ein Server erstellt werden, der Anfragen mehrerer Clients annehmen und beantworten kann.
 Ziel ist hier eine Gegenüberstellung zweier Lösungsansätze - statisch & funktional.
 
-### Umsetzung
+## Umsetzung
 Hier ist vor allem entscheidend, wie der Server die vielen Anfragen handeln kann.
 Wir benötigen drei Klassen - bestehend aus den zwei Instanzen (Client & Server)
 und einem ClientHandler, welcher hier als Thread erzeugt wird und die beiden miteinander agieren lässt.
 
-#### Server:
+### Server:
 Erstellt einen lokalen Server (Server Socket), der Verbindungsanfragen von Clients akzeptiert
 * Server Socket ss mit Port (int) initialisieren
 1. Endlosschleife erzeugen
@@ -32,14 +30,13 @@ Erstellt einen Client (Socket), der sich auf den lokalen Server verbindet
 
 ### ClientHandler (wird nur bei statischer Version benötigt)
 
-Subklasse von Thread, ein Objekt dieser Klasse wird bei jeder Clientanfrage an den Server erzeugt.
-run()-Methode: Fragt den Benutzer, was er machen will, liest die Antwort und schreibt zurück.
-
+* Subklasse von Thread, Objekt wird bei jeder Clientanfrage an den Server erzeugt
+* run()-Methode soll Nutzer fragen, Antwort auslesen und diese zurückgeben
 Da jeder Client einen eigenen In- & Outputstream erhalten soll, müssen die drei Attribute 
 (Inputstream dis, Outputstream dos & Socket s) initialisiert und dem Konstruktor übergeben werden.
 
 run()-Methode:
-1. mit ```while(true) { ... }``` eine Endlosschleife erzeugen
+1. Endlosschleife erzeugen
 2. im try/catch Block findet die Verarbeitung der Nachrichten statt
 3. Anfrage über den Outputstream an den Client, Vorschläge zur Eingabe (Date, Exit)
 4. Eingabe vom Client über Inputstream lesen
