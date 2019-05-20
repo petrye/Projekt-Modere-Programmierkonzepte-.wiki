@@ -1,5 +1,5 @@
 # [[Aufgabenstellung|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki]]
-# Umsetzung
+# [[Umsetzngstext|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/Umsetzung]]
 ## Server
 ## Client
 ## ClientHandler
