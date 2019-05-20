@@ -1,4 +1,4 @@
-# [[Einleitung|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/1.-Einleitung]]
+# [[Aufgabenstellung|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/1.-Aufgabenstellung]]
 # [[Umsetzung|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/2.-Umsetzung]]
 ## [[Server|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/3.-Server]]
 ## [[Client|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/4.-Client]]
