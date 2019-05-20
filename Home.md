@@ -2,4 +2,4 @@ Hallo! Wie schön, dass Sie hierher gefunden haben. Vor allem Sie, Herr Reichwal
 
 Ihnen viel Spaß beim Ausprobieren!
 
-Niclas Strauch, Timon Pitz, Jan Eger, Eric Petry & Lukas Ganß
+#### Niclas Strauch, Timon Pitz, Jan Eger, Eric Petry & Lukas Ganß
