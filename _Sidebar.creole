@@ -4,3 +4,4 @@
 ## [[Server|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/3.-Server]]
 ## [[Client|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/4.-Client]]
 ## [[ClientHandler|https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/5.-ClientHandler]]
+# [[https://github.com/petrye/Projekt-Modere-Programmierkonzepte-/wiki/7.-Statisch-vs.-Funktional|Statisch vs. Funktional]]
