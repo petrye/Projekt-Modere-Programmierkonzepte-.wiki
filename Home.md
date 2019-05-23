@@ -7,7 +7,7 @@ Rechts finden Sie ein Inhaltsverzeichnis, durch welches Sie navigieren können.
 Hier sollte die Umsetzung der benötigten Klassen (sowohl im statischen, als auch im funktionalen) klar werden.
   
 *Quellen*: 
-1. https://www.geeksforgeeks.org/introducing-threads-socket-programming-java/ (23.05.19)
-2. http://openbook.rheinwerk-verlag.de/javainsel9/javainsel_21_007.htm (23.05.19)
+1. https://www.geeksforgeeks.org/introducing-threads-socket-programming-java/ *(23.05.19)*
+2. http://openbook.rheinwerk-verlag.de/javainsel9/javainsel_21_007.htm *(23.05.19)*
 
 #### Niclas Strauch, Timon Pitz, Jan Eger, Eric Petry & Lukas Ganß
