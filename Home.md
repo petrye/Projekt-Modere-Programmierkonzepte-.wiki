@@ -6,4 +6,6 @@ Die Klasse ***Server*** wird gestartet. Danach kann man die Klasse ***Client*** 
 Rechts finden Sie ein Inhaltsverzeichnis, durch welches Sie navigieren können.   
 Hier sollte die Umsetzung der benötigten Klassen (sowohl im statischen, als auch im funktionalen) klar werden.
   
+Quelle: https://www.geeksforgeeks.org/introducing-threads-socket-programming-java/
+
 #### Niclas Strauch, Timon Pitz, Jan Eger, Eric Petry & Lukas Ganß
